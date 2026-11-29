@@ -1,0 +1,15 @@
+[gd_resource type="TEnemyConfig" format=3 uid="uid://sygc4h1d4lst"]
+
+[ext_resource type="SpriteFrames" uid="uid://b4ftwrsiqwis1" path="res://assets/animation/快速敌人动画.tres" id="1_kry2c"]
+[ext_resource type="TPickUpConfig" uid="uid://b7mlnjoo6elcl" path="res://assets/config/移速道具.tres" id="2_kry2c"]
+
+[resource]
+"类型" = 3
+"显示名称" = "快速敌人"
+"最大生命值" = 2.0
+"移动速度" = 30.0
+"碰撞半径" = 5.0
+"帧动画" = ExtResource("1_kry2c")
+"特效动画名称" = ""
+"掉落概率" = 0.5
+"掉落配置" = Array[TPickUpConfig]([ExtResource("2_kry2c")])

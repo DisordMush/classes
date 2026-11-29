@@ -1,0 +1,19 @@
+[gd_scene format=3 uid="uid://df8a8g7c8ho78"]
+
+[ext_resource type="Texture2D" uid="uid://dj8n1rc1ireqy" path="res://assets/texture/道具ui.png" id="1_8asor"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_u8xst"]
+atlas = ExtResource("1_8asor")
+region = Rect2(22, 23, 4, 4)
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_8asor"]
+radius = 2.0
+
+[node name="TBullet" type="TBullet" unique_id=1920307470]
+collision_layer = 16
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=222342333]
+texture = SubResource("AtlasTexture_u8xst")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1653037204]
+shape = SubResource("CircleShape2D_8asor")

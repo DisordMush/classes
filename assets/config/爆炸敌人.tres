@@ -1,0 +1,19 @@
+[gd_resource type="TEnemyConfig" format=3 uid="uid://1g02bniu6xt"]
+
+[ext_resource type="SpriteFrames" uid="uid://jabf8cna7mnr" path="res://assets/animation/自爆敌人动画.tres" id="1_2w0ky"]
+[ext_resource type="TPickUpConfig" uid="uid://b7mlnjoo6elcl" path="res://assets/config/移速道具.tres" id="2_2w0ky"]
+[ext_resource type="TPickUpConfig" uid="uid://bc500n33t7khl" path="res://assets/config/射速道具.tres" id="3_ddnju"]
+[ext_resource type="TPickUpConfig" uid="uid://bnpbvmgabfabf" path="res://assets/config/螺旋射击.tres" id="4_wokw0"]
+
+[resource]
+"类型" = 4
+"显示名称" = "爆炸敌人"
+"最大生命值" = 2.0
+"移动速度" = 15.0
+"碰撞半径" = 8.0
+"帧动画" = ExtResource("1_2w0ky")
+"死亡时自爆" = true
+"爆炸伤害" = 1.0
+"爆炸半径" = 24.0
+"掉落概率" = 0.8
+"掉落配置" = Array[TPickUpConfig]([ExtResource("2_2w0ky"), ExtResource("3_ddnju"), ExtResource("4_wokw0")])

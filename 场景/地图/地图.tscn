@@ -1,0 +1,237 @@
+[gd_scene format=4 uid="uid://c7tth1e601nxk"]
+
+[ext_resource type="Texture2D" uid="uid://cmdewp0eggv1n" path="res://assets/texture/瓦片.png" id="1_kt8by"]
+[ext_resource type="Texture2D" uid="uid://7fftim5oxfes" path="res://assets/texture/动态瓦片.png" id="2_m8cio"]
+[ext_resource type="TEnemyConfig" uid="uid://sygc4h1d4lst" path="res://assets/config/快速敌人.tres" id="3_cyd4h"]
+[ext_resource type="PackedScene" uid="uid://14lg7up5x2w7" path="res://actor/player/玩家.tscn" id="3_kayse"]
+[ext_resource type="TEnemyConfig" uid="uid://1g02bniu6xt" path="res://assets/config/爆炸敌人.tres" id="4_gddey"]
+[ext_resource type="PackedScene" uid="uid://bow742ji68ura" path="res://道具/道具.tscn" id="4_kf0xa"]
+[ext_resource type="TEnemyConfig" uid="uid://bnh4covkm0tub" path="res://assets/config/缓慢敌人.tres" id="5_a4l7r"]
+[ext_resource type="TPickUpConfig" uid="uid://bc500n33t7khl" path="res://assets/config/射速道具.tres" id="5_hukcm"]
+[ext_resource type="Texture2D" uid="uid://dj8n1rc1ireqy" path="res://assets/texture/道具ui.png" id="6_yyms1"]
+[ext_resource type="FontFile" uid="uid://b2ebsb4s20cls" path="res://assets/font/IPix.ttf" id="7_ie2jk"]
+[ext_resource type="PackedScene" uid="uid://bykr0e3q1rjn3" path="res://actor/敌人/敌人.tscn" id="8_enemy"]
+[ext_resource type="TEnemyConfig" uid="uid://cf1ds1dena758" path="res://assets/config/基础敌人.tres" id="9_enemy_config"]
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_m8cio"]
+texture = ExtResource("1_kt8by")
+0:0/0 = 0
+1:0/0 = 0
+1:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+2:0/0 = 0
+2:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+0:1/0 = 0
+0:1/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+1:1/0 = 0
+2:1/0 = 0
+0:2/0 = 0
+0:2/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+1:2/0 = 0
+2:2/0 = 0
+3:2/0 = 0
+3:2/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+2:3/0 = 0
+2:3/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+3:3/0 = 0
+3:3/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+
+[sub_resource type="TileSet" id="TileSet_k3dh7"]
+physics_layer_0/collision_layer = 1
+physics_layer_0/collision_mask = 16
+sources/0 = SubResource("TileSetAtlasSource_m8cio")
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_kf0xa"]
+texture = ExtResource("2_m8cio")
+0:2/animation_speed = 8.0
+0:2/animation_frame_0/duration = 1.0
+0:2/animation_frame_1/duration = 1.0
+0:2/animation_frame_2/duration = 1.0
+0:2/animation_frame_3/duration = 1.0
+0:2/0 = 0
+0:2/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+0:3/animation_speed = 8.0
+0:3/animation_frame_0/duration = 1.0
+0:3/animation_frame_1/duration = 1.0
+0:3/animation_frame_2/duration = 1.0
+0:3/animation_frame_3/duration = 1.0
+0:3/0 = 0
+0:3/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+0:4/animation_speed = 8.0
+0:4/animation_frame_0/duration = 1.0
+0:4/animation_frame_1/duration = 1.0
+0:4/animation_frame_2/duration = 1.0
+0:4/animation_frame_3/duration = 1.0
+0:4/0 = 0
+0:4/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+0:5/animation_speed = 8.0
+0:5/animation_frame_0/duration = 1.0
+0:5/animation_frame_1/duration = 1.0
+0:5/animation_frame_2/duration = 1.0
+0:5/animation_frame_3/duration = 1.0
+0:5/0 = 0
+0:5/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+0:0/size_in_atlas = Vector2i(1, 2)
+0:0/animation_speed = 4.0
+0:0/animation_frame_0/duration = 1.0
+0:0/animation_frame_1/duration = 1.0
+0:0/animation_frame_2/duration = 1.0
+0:0/animation_frame_3/duration = 1.0
+0:0/0 = 0
+
+[sub_resource type="TileSet" id="TileSet_m8cio"]
+physics_layer_0/collision_layer = 1
+physics_layer_0/collision_mask = 16
+sources/0 = SubResource("TileSetAtlasSource_kf0xa")
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_kayse"]
+size = Vector2(20, 360)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_mkd5o"]
+atlas = ExtResource("6_yyms1")
+region = Rect2(0, 16, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_fnvq1"]
+atlas = ExtResource("6_yyms1")
+region = Rect2(16, 0, 48, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ie2jk"]
+atlas = ExtResource("6_yyms1")
+region = Rect2(0, 0, 16, 16)
+
+[node name="Node2D" type="Node2D" unique_id=1468729808]
+metadata/_edit_lock_ = true
+
+[node name="TGameManager" type="TGameManager" parent="." unique_id=1687144521 node_paths=PackedStringArray("玩家", "敌人容器", "刷新点容器", "刷怪计时器")]
+"敌人场景" = ExtResource("8_enemy")
+"敌人配置列表" = Array[TEnemyConfig]([ExtResource("9_enemy_config"), ExtResource("3_cyd4h"), ExtResource("4_gddey"), ExtResource("5_a4l7r")])
+"玩家" = NodePath("TPlayer")
+"敌人容器" = NodePath("敌人容器")
+"刷新点容器" = NodePath("敌人刷新点")
+"刷怪计时器" = NodePath("刷怪计时器")
+metadata/_edit_lock_ = true
+
+[node name="地面" type="TileMapLayer" parent="TGameManager" unique_id=1191470293]
+tile_map_data = PackedByteArray("AAAAAAAAAAADAAIAAAAAAAEAAAADAAMAAAAAAAIAAAABAAAAAAAAAAMAAAABAAAAAAAAAAQAAAABAAAAAAAAAAUAAAABAAAAAAAAAAYAAAAAAAIAAAAAAAcAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAAsAAAABAAAAAAAAAAwAAAADAAMAADAAAA0AAAADAAIAADAAAA4AAAABAAAAAAAAAA8AAAACAAAAAAABAAAAAAAAAAAAAAABAAEAAAAAAAAAAAABAAIAAAAAAAAAAAABAAMAAAAAAAAAAAABAAQAAAAAAAAAAAABAAUAAAABAAIAAAABAAYAAAAAAAAAAAABAAcAAAAAAAAAAAABAAgAAAAAAAAAAAABAAkAAAAAAAAAAAABAAoAAAAAAAAAAAABAAsAAAAAAAAAAAABAAwAAAAAAAAAAAABAA0AAAAAAAAAAAABAA4AAAAAAAAAAAABAA8AAAACAAMAAAACAAAAAAAAAAAAAAACAAEAAAAAAAAAAAACAAIAAAACAAIAAAACAAMAAAACAAMAAAACAAQAAAAAAAAAAAACAAUAAAAAAAAAAAACAAYAAAAAAAAAAAACAAcAAAAAAAAAAAACAAgAAAACAAEAAAACAAkAAAACAAEAAAACAAoAAAACAAEAAAACAAsAAAAAAAAAAAACAAwAAAAAAAAAAAACAA0AAAABAAEAAAACAA4AAAACAAMAAAACAA8AAAACAAAAAAADAAAAAAAAAAAAAAADAAEAAAAAAAAAAAADAAIAAAAAAAAAAAADAAMAAAACAAMAAAADAAQAAAAAAAAAAAADAAUAAAAAAAAAAAADAAYAAAAAAAAAAAADAAcAAAACAAEAAAADAAgAAAACAAEAAAADAAkAAAACAAEAAAADAAoAAAABAAIAAAADAAsAAAAAAAAAAAADAAwAAAAAAAAAAAADAA0AAAAAAAAAAAADAA4AAAABAAEAAAADAA8AAAACAAMAAAAEAAAAAAAAAAAAAAAEAAEAAAAAAAAAAAAEAAIAAAAAAAAAAAAEAAMAAAAAAAAAAAAEAAQAAAAAAAAAAAAEAAUAAAAAAAAAAAAEAAYAAAAAAAAAAAAEAAcAAAAAAAAAAAAEAAgAAAACAAEAAAAEAAkAAAABAAIAAAAEAAoAAAAAAAAAAAAEAAsAAAAAAAAAAAAEAAwAAAAAAAAAAAAEAA0AAAAAAAAAAAAEAA4AAAAAAAAAAAAEAA8AAAAAAAIAAAAFAAAAAAAAAAAAAAAFAAEAAAAAAAAAAAAFAAIAAAAAAAAAAAAFAAMAAAAAAAAAAAAFAAQAAAAAAAAAAAAFAAUAAAAAAAAAAAAFAAYAAAABAAEAAAAFAAcAAAAAAAAAAAAFAAgAAAAAAAAAAAAFAAkAAAAAAAAAAAAFAAoAAAAAAAAAAAAFAAsAAAAAAAAAAAAFAAwAAAAAAAAAAAAFAA0AAAAAAAAAAAAFAA4AAAAAAAAAAAAFAA8AAAABAAAAAAAGAAAAAAAAAAAAAAAGAAEAAAAAAAAAAAAGAAIAAAAAAAAAAAAGAAMAAAAAAAAAAAAGAAQAAAAAAAAAAAAGAAUAAAAAAAAAAAAGAAYAAAAAAAAAAAAGAAcAAAAAAAAAAAAGAAgAAAAAAAAAAAAGAAkAAAAAAAAAAAAGAAoAAAAAAAAAAAAGAAsAAAAAAAAAAAAGAAwAAAAAAAAAAAAGAA0AAAAAAAAAAAAGAA4AAAAAAAAAAAAGAA8AAAACAAMAAAAHAAAAAAAAAAAAAAAHAAEAAAAAAAAAAAAHAAIAAAAAAAAAAAAHAAMAAAAAAAAAAAAHAAQAAAAAAAAAAAAHAAUAAAABAAEAAAAHAAYAAAACAAMAAAAHAAcAAAACAAMAAAAHAAgAAAAAAAAAAAAHAAkAAAAAAAAAAAAHAAoAAAAAAAAAAAAHAAsAAAAAAAAAAAAHAAwAAAAAAAAAAAAHAA0AAAAAAAAAAAAHAA4AAAAAAAAAAAAHAA8AAAAAAAAAAAAIAAAAAAAAAAAAAAAIAAEAAAAAAAAAAAAIAAIAAAAAAAAAAAAIAAMAAAAAAAAAAAAIAAQAAAAAAAAAAAAIAAUAAAAAAAAAAAAIAAYAAAACAAMAAAAIAAcAAAACAAMAAAAIAAgAAAAAAAAAAAAIAAkAAAAAAAAAAAAIAAoAAAAAAAAAAAAIAAsAAAAAAAAAAAAIAAwAAAAAAAAAAAAIAA0AAAAAAAAAAAAIAA4AAAAAAAAAAAAIAA8AAAAAAAAAAAAJAAAAAAAAAAAAAAAJAAEAAAAAAAAAAAAJAAIAAAAAAAAAAAAJAAMAAAAAAAAAAAAJAAQAAAAAAAAAAAAJAAUAAAAAAAAAAAAJAAYAAAAAAAAAAAAJAAcAAAAAAAAAAAAJAAgAAAAAAAAAAAAJAAkAAAAAAAAAAAAJAAoAAAAAAAAAAAAJAAsAAAAAAAAAAAAJAAwAAAAAAAAAAAAJAA0AAAAAAAAAAAAJAA4AAAAAAAAAAAAJAA8AAAAAAAAAAAAKAAAAAAAAAAAAAAAKAAEAAAAAAAAAAAAKAAIAAAAAAAAAAAAKAAMAAAABAAEAAAAKAAQAAAAAAAAAAAAKAAUAAAAAAAAAAAAKAAYAAAAAAAAAAAAKAAcAAAAAAAAAAAAKAAgAAAAAAAAAAAAKAAkAAAAAAAAAAAAKAAoAAAAAAAAAAAAKAAwAAAACAAMAAAAKAA0AAAAAAAAAAAAKAA4AAAAAAAAAAAAKAA8AAAABAAAAAAALAAAAAAABAAAAAAALAAEAAAAAAAAAAAALAAIAAAAAAAAAAAALAAMAAAACAAEAAAALAAQAAAAAAAAAAAALAAUAAAAAAAAAAAALAAYAAAAAAAAAAAALAAcAAAAAAAAAAAALAAgAAAAAAAAAAAALAAkAAAAAAAAAAAALAAoAAAAAAAAAAAALAA0AAAAAAAAAAAALAA4AAAAAAAAAAAALAA8AAAABAAAAAAAMAAEAAAAAAAAAAAAMAAIAAAAAAAAAAAAMAAQAAAAAAAAAAAAMAAUAAAAAAAAAAAAMAAYAAAAAAAAAAAAMAAcAAAAAAAAAAAAMAAgAAAAAAAAAAAAMAAkAAAAAAAAAAAAMAAoAAAABAAEAAAAMAAsAAAAAAAAAAAAMAA0AAAAAAAAAAAAMAA4AAAAAAAAAAAAMAA8AAAAAAAIAAAANAAAAAAAAAAIAAAANAAEAAAACAAMAAAANAAIAAAAAAAAAAAANAAMAAAAAAAAAAAANAAQAAAAAAAAAAAANAAUAAAAAAAAAAAANAAYAAAAAAAAAAAANAAcAAAAAAAAAAAANAAgAAAAAAAAAAAANAAkAAAAAAAAAAAANAAoAAAACAAEAAAANAAsAAAAAAAAAAAANAAwAAAAAAAAAAAANAA0AAAAAAAAAAAANAA4AAAACAAMAAAANAA8AAAADAAIAAGAOAAAAAAAAAAAAAAAOAAEAAAACAAMAAAAOAAIAAAAAAAAAAAAOAAMAAAACAAIAAAAOAAQAAAAAAAAAAAAOAAUAAAAAAAAAAAAOAAYAAAAAAAAAAAAOAAcAAAAAAAAAAAAOAAgAAAAAAAAAAAAOAAkAAAAAAAAAAAAOAAoAAAAAAAAAAAAOAAsAAAAAAAAAAAAOAAwAAAAAAAAAAAAOAA0AAAACAAMAAAAOAA4AAAACAAMAAAAOAA8AAAADAAMAAGAPAAAAAAADAAMAADAPAAEAAAADAAIAADAPAAIAAAADAAMAADAPAAMAAAADAAIAADAPAAQAAAADAAMAADAPAAUAAAADAAIAADAPAAYAAAAAAAAAAAAPAAcAAAAAAAAAAAAPAAgAAAAAAAAAAAAPAAkAAAAAAAAAAAAPAAoAAAAAAAAAAAAPAAsAAAAAAAAAAAAPAAwAAAABAAAAAAAPAA0AAAABAAAAAAAPAA4AAAAAAAIAAAAPAA8AAAAAAAIAAAALAAwAAAACAAMAAAAMAAwAAAAAAAAAAAAKAAsAAAACAAIAAAALAAsAAAAAAAAAAAAMAAMAAAAAAAAAAAAMAAAAAAAAAAIAAAA=")
+tile_set = SubResource("TileSet_k3dh7")
+metadata/_edit_lock_ = true
+
+[node name="动画" type="TileMapLayer" parent="TGameManager" unique_id=412008526]
+tile_map_data = PackedByteArray("AAAAAAcAAAAAAAAAAAAAAAgAAAAAAAAAAAAGAAAAAAAAAAUAAAAHAAAAAAAAAAUAAAAIAAAAAAAAAAUAAAAOAAIAAAAAAAUAAAALAA8AAAAAAAUAAAAMAA8AAAAAAAUAAAAPAAcAAAAAAAAAAAAPAAgAAAAAAAAAAAAPAAkAAAAAAAQAAAAPAAoAAAAAAAQAAAAAAAkAAAAAAAIAAAAAAAoAAAAAAAIAAAAPAAsAAAAAAAMAAAABAAAAAAAAAAQAAAACAAAAAAAAAAQAAAADAAAAAAAAAAMAAAAEAAAAAAAAAAMAAAAFAAAAAAAAAAIAAAABAAEAAAAAAAIAAAAJAAAAAAAAAAIAAAAKAAAAAAAAAAMAAAAOAAAAAAAAAAQAAAAMAAAAAAAAAAIAAAABAA4AAAAAAAMAAAABAA0AAAAAAAIAAAAPAAYAAAAAAAIAAAA=")
+tile_set = SubResource("TileSet_m8cio")
+metadata/_edit_lock_ = true
+
+[node name="Camera2D" type="Camera2D" parent="TGameManager" unique_id=727965676]
+offset = Vector2(128, 128)
+zoom = Vector2(2.28, 2.28)
+metadata/_edit_lock_ = true
+
+[node name="TPlayer" parent="TGameManager" unique_id=270684176 instance=ExtResource("3_kayse")]
+position = Vector2(104, 69)
+metadata/_edit_lock_ = true
+
+[node name="空气墙" type="StaticBody2D" parent="TGameManager" unique_id=588934429]
+collision_mask = 16
+metadata/_edit_lock_ = true
+metadata/_edit_group_ = true
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="TGameManager/空气墙" unique_id=1619443267]
+position = Vector2(-10, 128)
+shape = SubResource("RectangleShape2D_kayse")
+
+[node name="CollisionShape2D2" type="CollisionShape2D" parent="TGameManager/空气墙" unique_id=967102153]
+position = Vector2(128, -10)
+rotation = 1.5707964
+shape = SubResource("RectangleShape2D_kayse")
+
+[node name="CollisionShape2D3" type="CollisionShape2D" parent="TGameManager/空气墙" unique_id=741804002]
+position = Vector2(266, 128)
+shape = SubResource("RectangleShape2D_kayse")
+
+[node name="CollisionShape2D4" type="CollisionShape2D" parent="TGameManager/空气墙" unique_id=2026153560]
+position = Vector2(135, 266)
+rotation = 1.5707964
+shape = SubResource("RectangleShape2D_kayse")
+
+[node name="敌人容器" type="Node2D" parent="TGameManager" unique_id=1074408487]
+metadata/_edit_lock_ = true
+
+[node name="敌人刷新点" type="Node2D" parent="TGameManager" unique_id=1026900296]
+metadata/_edit_lock_ = true
+metadata/_edit_group_ = true
+
+[node name="左" type="Marker2D" parent="TGameManager/敌人刷新点" unique_id=1512904782]
+position = Vector2(9, 128)
+
+[node name="右" type="Marker2D" parent="TGameManager/敌人刷新点" unique_id=2044973576]
+position = Vector2(248, 125)
+
+[node name="下" type="Marker2D" parent="TGameManager/敌人刷新点" unique_id=1972417573]
+position = Vector2(135, 249)
+
+[node name="刷怪计时器" type="Timer" parent="TGameManager" unique_id=1174285254]
+
+[node name="TPickuPArea" parent="." unique_id=833886954 instance=ExtResource("4_kf0xa")]
+"道具配置" = ExtResource("5_hukcm")
+position = Vector2(184, 55)
+
+[node name="TGameHud" type="TGameHud" parent="." unique_id=2040116833 node_paths=PackedStringArray("生命值标签", "时间条", "弹窗", "玩家")]
+"生命值标签" = NodePath("HSplitContainer/Label")
+"时间条" = NodePath("时间条")
+"弹窗" = NodePath("../AcceptDialog")
+"玩家" = NodePath("../TGameManager/TPlayer")
+
+[node name="HSplitContainer" type="HSplitContainer" parent="TGameHud" unique_id=442828712]
+offset_left = 80.0
+offset_top = 128.0
+offset_right = 157.0
+offset_bottom = 192.0
+metadata/_edit_lock_ = true
+metadata/_edit_group_ = true
+
+[node name="icon" type="TextureRect" parent="TGameHud/HSplitContainer" unique_id=2040899219]
+custom_minimum_size = Vector2(64, 64)
+layout_mode = 2
+texture = SubResource("AtlasTexture_mkd5o")
+
+[node name="Label" type="Label" parent="TGameHud/HSplitContainer" unique_id=2087950139]
+layout_mode = 2
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_colors/font_outline_color = Color(1, 0.36760467, 0.8212802, 1)
+theme_override_constants/outline_size = 4
+theme_override_fonts/font = ExtResource("7_ie2jk")
+theme_override_font_sizes/font_size = 24
+text = "x 999"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="时间条" type="TextureRect" parent="TGameHud" unique_id=192249942]
+anchors_preset = -1
+anchor_left = 0.523
+anchor_right = 0.523
+offset_left = -239.44
+offset_right = 240.56
+offset_bottom = 64.0
+grow_horizontal = 2
+texture = SubResource("AtlasTexture_fnvq1")
+
+[node name="timeicon" type="TextureRect" parent="TGameHud" unique_id=256550075]
+custom_minimum_size = Vector2(64, 64)
+anchors_preset = -1
+anchor_left = 0.298
+anchor_right = 0.298
+offset_left = -31.440002
+offset_right = 32.559998
+offset_bottom = 64.0
+texture = SubResource("AtlasTexture_ie2jk")
+
+[node name="AcceptDialog" type="AcceptDialog" parent="." unique_id=1053809146]
+process_mode = 2
+oversampling_override = 1.0
+title = "游戏结束"
+position = Vector2i(91, 0)
+size = Vector2i(200, 100)
+unresizable = true
+ok_button_text = "结束"
+dialog_text = "强强!!?"
+
+[connection signal="生命值变化" from="TGameManager/TPlayer" to="TGameHud" method="_更新剩余生命值标签"]

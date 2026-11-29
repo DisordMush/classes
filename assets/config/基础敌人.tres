@@ -1,0 +1,15 @@
+[gd_resource type="TEnemyConfig" format=3 uid="uid://cf1ds1dena758"]
+
+[ext_resource type="SpriteFrames" uid="uid://b60wss47gumxx" path="res://assets/animation/基础敌人动画.tres" id="1_8yysk"]
+[ext_resource type="TPickUpConfig" uid="uid://b7mlnjoo6elcl" path="res://assets/config/移速道具.tres" id="2_e7t5j"]
+[ext_resource type="TPickUpConfig" uid="uid://bc500n33t7khl" path="res://assets/config/射速道具.tres" id="3_f17y3"]
+
+[resource]
+"显示名称" = "基础敌人"
+"最大生命值" = 3.0
+"移动速度" = 20.0
+"碰撞半径" = 6.0
+"帧动画" = ExtResource("1_8yysk")
+"特效动画名称" = ""
+"掉落概率" = 0.2
+"掉落配置" = Array[TPickUpConfig]([ExtResource("2_e7t5j"), ExtResource("3_f17y3")])

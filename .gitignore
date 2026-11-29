@@ -1,0 +1,9 @@
+.godot/
+.import/
+.vscode/
+.idea/
+*.pdb
+.env
+.env.local
+*.tmp
+*.log

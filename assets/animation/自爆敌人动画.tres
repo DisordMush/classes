@@ -1,0 +1,99 @@
+[gd_resource type="SpriteFrames" format=3 uid="uid://jabf8cna7mnr"]
+
+[ext_resource type="Texture2D" uid="uid://bnt8gpjri74ho" path="res://assets/texture/源石虫.png" id="1_yyoon"]
+[ext_resource type="Texture2D" uid="uid://bh1cijh4u1viy" path="res://assets/texture/爆炸特效.png" id="2_lrw1l"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_8dkgo"]
+atlas = ExtResource("1_yyoon")
+region = Rect2(0, 128, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_nad8o"]
+atlas = ExtResource("1_yyoon")
+region = Rect2(32, 128, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_emqx2"]
+atlas = ExtResource("1_yyoon")
+region = Rect2(64, 128, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_6qfwk"]
+atlas = ExtResource("1_yyoon")
+region = Rect2(0, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_8cq2t"]
+atlas = ExtResource("1_yyoon")
+region = Rect2(32, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_tp2s8"]
+atlas = ExtResource("1_yyoon")
+region = Rect2(64, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_if2dt"]
+atlas = ExtResource("2_lrw1l")
+region = Rect2(0, 0, 48, 48)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_pm6j2"]
+atlas = ExtResource("2_lrw1l")
+region = Rect2(48, 0, 48, 48)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_4c3k7"]
+atlas = ExtResource("2_lrw1l")
+region = Rect2(96, 0, 48, 48)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_20xeb"]
+atlas = ExtResource("2_lrw1l")
+region = Rect2(144, 0, 48, 48)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_soww1"]
+atlas = ExtResource("2_lrw1l")
+region = Rect2(192, 0, 48, 48)
+
+[resource]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_8dkgo")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_nad8o")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_emqx2")
+}],
+"loop": 0,
+"name": &"death",
+"speed": 10.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_6qfwk")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_8cq2t")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_tp2s8")
+}],
+"loop": 1,
+"name": &"move",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_if2dt")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_pm6j2")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_4c3k7")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_20xeb")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_soww1")
+}],
+"loop": 0,
+"name": &"爆炸",
+"speed": 10.0
+}]

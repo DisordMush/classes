@@ -1,0 +1,14 @@
+    Checking cfg-if v1.0.5
+    Checking rand_core v0.10.1
+    Checking godot-cell v0.5.6
+    Checking cpufeatures v0.3.1
+    Checking glam v0.32.1
+    Checking signals2 v0.3.3
+    Checking godot-ffi v0.5.6
+    Checking getrandom v0.4.3
+    Checking chacha20 v0.10.2
+    Checking rand v0.10.4
+    Checking godot-core v0.5.6
+    Checking godot v0.5.6
+    Checking rust v0.1.0 (F:\Godot\Project\class1\rust)
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 20.46s

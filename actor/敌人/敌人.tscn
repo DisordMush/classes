@@ -1,0 +1,54 @@
+[gd_scene format=3 uid="uid://bykr0e3q1rjn3"]
+
+[ext_resource type="TEnemyConfig" uid="uid://cf1ds1dena758" path="res://assets/config/基础敌人.tres" id="1_otsu4"]
+[ext_resource type="SpriteFrames" uid="uid://b60wss47gumxx" path="res://assets/animation/基础敌人动画.tres" id="2_ne11m"]
+[ext_resource type="PackedScene" uid="uid://bow742ji68ura" path="res://道具/道具.tscn" id="3_pickup"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_w3xco"]
+resource_local_to_scene = true
+radius = 4.0
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_1s15a"]
+resource_local_to_scene = true
+radius = 6.0
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_otsu4"]
+resource_local_to_scene = true
+radius = 8.0
+
+[node name="敌人" type="TEnemy" unique_id=787558346 node_paths=PackedStringArray("动画节点", "碰撞节点", "伤害传感器", "伤害传感器碰撞区域", "爆炸传感器", "爆炸传感器碰撞区域")]
+"动画节点" = NodePath("AnimatedSprite2D")
+"碰撞节点" = NodePath("CollisionShape2D")
+"伤害传感器" = NodePath("伤害")
+"伤害传感器碰撞区域" = NodePath("伤害/CollisionShape2D")
+"爆炸传感器" = NodePath("爆炸")
+"爆炸传感器碰撞区域" = NodePath("爆炸/CollisionShape2D")
+"配置" = ExtResource("1_otsu4")
+"道具场景" = ExtResource("3_pickup")
+collision_layer = 4
+collision_mask = 19
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=400265754]
+position = Vector2(0, -4)
+sprite_frames = ExtResource("2_ne11m")
+animation = &"death"
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=573332201]
+shape = SubResource("CircleShape2D_w3xco")
+debug_color = Color(1, 1, 1, 0.41960785)
+
+[node name="伤害" type="Area2D" parent="." unique_id=452095012]
+collision_layer = 8
+collision_mask = 18
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="伤害" unique_id=832045788]
+shape = SubResource("CircleShape2D_1s15a")
+debug_color = Color(0.78211236, 0.43605733, 0, 0.41960785)
+
+[node name="爆炸" type="Area2D" parent="." unique_id=125898445]
+collision_layer = 64
+collision_mask = 6
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="爆炸" unique_id=232362322]
+shape = SubResource("CircleShape2D_otsu4")
+debug_color = Color(0, 0.60130966, 0.68717045, 0.41960785)

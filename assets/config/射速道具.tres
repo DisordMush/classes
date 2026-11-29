@@ -1,0 +1,9 @@
+[gd_resource type="TPickUpConfig" format=3 uid="uid://bc500n33t7khl"]
+
+[ext_resource type="Texture2D" uid="uid://bn3qxr0fkkp1m" path="res://assets/atlas/强化射速.tres" id="1_qitxa"]
+
+[resource]
+"显示名称" = "强化射速"
+"掉落权重" = 2.0
+"图标纹理" = ExtResource("1_qitxa")
+"射速倍率" = 2.0

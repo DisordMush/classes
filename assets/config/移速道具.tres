@@ -1,0 +1,9 @@
+[gd_resource type="TPickUpConfig" format=3 uid="uid://b7mlnjoo6elcl"]
+
+[ext_resource type="Texture2D" uid="uid://dlec4twi1oasv" path="res://assets/atlas/强化移速.tres" id="1_g1log"]
+
+[resource]
+"道具类型" = 2
+"显示名称" = "强化移速"
+"掉落权重" = 2.0
+"图标纹理" = ExtResource("1_g1log")

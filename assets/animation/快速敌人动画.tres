@@ -1,0 +1,58 @@
+[gd_resource type="SpriteFrames" format=3 uid="uid://b4ftwrsiqwis1"]
+
+[ext_resource type="Texture2D" uid="uid://bnt8gpjri74ho" path="res://assets/texture/源石虫.png" id="1_2vtiy"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_g1jk0"]
+atlas = ExtResource("1_2vtiy")
+region = Rect2(0, 160, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_tt1oy"]
+atlas = ExtResource("1_2vtiy")
+region = Rect2(32, 160, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_per7q"]
+atlas = ExtResource("1_2vtiy")
+region = Rect2(64, 160, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ab2mg"]
+atlas = ExtResource("1_2vtiy")
+region = Rect2(0, 64, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_aytoa"]
+atlas = ExtResource("1_2vtiy")
+region = Rect2(32, 64, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_yw03w"]
+atlas = ExtResource("1_2vtiy")
+region = Rect2(64, 64, 32, 32)
+
+[resource]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_g1jk0")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_tt1oy")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_per7q")
+}],
+"loop": 0,
+"name": &"death",
+"speed": 10.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ab2mg")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_aytoa")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_yw03w")
+}],
+"loop": 1,
+"name": &"move",
+"speed": 5.0
+}]

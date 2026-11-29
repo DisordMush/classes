@@ -1,0 +1,9 @@
+[gd_resource type="TPickUpConfig" format=3 uid="uid://bnpbvmgabfabf"]
+
+[ext_resource type="Texture2D" uid="uid://gw2t64mkgmcg" path="res://assets/atlas/强化射击模式.tres" id="1_mkd5o"]
+
+[resource]
+"道具类型" = 3
+"显示名称" = "螺旋射击"
+"掉落权重" = 1.0
+"图标纹理" = ExtResource("1_mkd5o")
